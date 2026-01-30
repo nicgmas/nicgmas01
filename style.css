@@ -1,0 +1,226 @@
+/* style.css - CSS bonito e simples para o portfólio */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #606c38 0%, #283618 100%);
+    min-height: 100vh;
+    padding: 20px;
+    line-height: 1.6;
+    color: #250902;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: flex;
+    min-height: 80vh;
+}
+
+.lado-esquerdo {
+    flex: 0 0 35%;
+    background: linear-gradient(145deg, #606c38, #283618);
+    color: #e0e1dd;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.lado-esquerdo img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    border: 5px solid #283618;
+    object-fit: cover;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.lado-esquerdo h2 {
+    color: #fefae0;
+    font-size: 1.3em;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #fefae0;
+    padding-bottom: 8px;
+}
+
+.lado-esquerdo p, .lado-esquerdo ul {
+    font-size: 0.95em;
+    opacity: 0.9;
+}
+
+.lado-esquerdo ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.lado-esquerdo li {
+    padding: 5px 0;
+}
+
+.lado-direito {
+    flex: 1;
+    padding: 50px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.header h1 {
+    font-size: 2.5em;
+    color: #6f1d1b;
+    margin-bottom: 5px;
+}
+
+.header span {
+    font-size: 1.2em;
+    color: #283618;
+    font-weight: 300;
+}
+
+.header p {
+    color: #283618;
+    margin-top: 15px;
+    font-size: 1.1em;
+}
+
+.section h2 {
+    color: #6f1d1b;
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 50px;
+    height: 3px;
+    background: #6f1d1b;
+    border-radius: 2px;
+}
+
+.job, .edu {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #6f1d1b;
+}
+
+.job strong, .edu strong {
+    color: #6f1d1b;
+    font-size: 1.1em;
+}
+
+.job small, .edu small {
+    color: #6f1d1b;
+    display: block;
+    margin-top: 5px;
+}
+
+.skills {
+    margin-top: 10px;
+}
+
+.skills div {
+    margin-bottom: 20px;
+}
+
+.skills .bar {
+    background: #6f1d1b;
+    height: 8px;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.skills span {
+    height: 100%;
+    background: linear-gradient(90deg, #606c38, #283618);
+    display: block;
+    border-radius: 4px;
+    transition: width 2s ease-in-out;
+}
+
+.hobbies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hobbies span {
+    background: #283618;
+    color: #fefae0;
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-size: 0.9em;
+    transition: transform 0.3s;
+}
+
+.hobbies span:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+}
+
+.links a {
+    color: #606c38;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        margin: 10px;
+        border-radius: 15px;
+    }
+
+    .lado-esquerdo {
+        flex: none;
+        padding: 30px 25px;
+    }
+
+    .lado-esquerdo img {
+        width: 140px;
+        height: 140px;
+    }
+
+    .lado-direito {
+        padding: 30px 25px;
+    }
+
+    .header h1 {
+        font-size: 2em;
+    }
+
+    .hobbies {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    .header h1 {
+        font-size: 1.8em;
+    }
+}
